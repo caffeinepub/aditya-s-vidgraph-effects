@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+    --background: 0.13 0.006 220;
+    --foreground: 0.93 0.005 220;
+    --card: 0.16 0.007 220;
+    --card-foreground: 0.93 0.005 220;
+    --popover: 0.14 0.007 220;
+    --popover-foreground: 0.93 0.005 220;
+    --primary: 0.73 0.14 174;
+    --primary-foreground: 0.1 0.005 220;
+    --secondary: 0.18 0.008 220;
+    --secondary-foreground: 0.93 0.005 220;
+    --muted: 0.2 0.008 220;
+    --muted-foreground: 0.65 0.008 220;
+    --accent: 0.73 0.14 174;
+    --accent-foreground: 0.1 0.005 220;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.24 0.01 220;
+    --input: 0.18 0.008 220;
+    --ring: 0.73 0.14 174;
+    --chart-1: 0.73 0.14 174;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.14 0.006 220;
+    --sidebar-foreground: 0.93 0.005 220;
+    --sidebar-primary: 0.73 0.14 174;
+    --sidebar-primary-foreground: 0.1 0.005 220;
+    --sidebar-accent: 0.2 0.008 220;
+    --sidebar-accent-foreground: 0.93 0.005 220;
+    --sidebar-border: 0.24 0.01 220;
+    --sidebar-ring: 0.73 0.14 174;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+/* Custom slider styling */
+.teal-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: oklch(0.24 0.01 220);
+  outline: none;
+  cursor: pointer;
+}
+
+.teal-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: oklch(0.73 0.14 174);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.teal-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+.teal-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: oklch(0.73 0.14 174);
+  cursor: pointer;
+  border: none;
+}
+
+.teal-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: oklch(0.13 0.006 220);
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(0.28 0.01 220);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.73 0.14 174 / 0.6);
+}
