@@ -53,15 +53,15 @@ export default {
           foreground: "oklch(var(--card-foreground))",
         },
         teal: {
-          DEFAULT: "oklch(0.73 0.14 174)",
-          dark: "oklch(0.64 0.13 174)",
-          muted: "oklch(0.73 0.14 174 / 0.15)",
+          DEFAULT: "oklch(0.55 0.13 174)",
+          dark: "oklch(0.45 0.12 174)",
+          muted: "oklch(0.55 0.13 174 / 0.12)",
         },
         surface: {
-          1: "oklch(0.13 0.006 220)",
-          2: "oklch(0.16 0.007 220)",
-          3: "oklch(0.18 0.008 220)",
-          4: "oklch(0.21 0.009 220)",
+          1: "oklch(0.97 0.003 220)",
+          2: "oklch(0.99 0.002 220)",
+          3: "oklch(0.94 0.004 220)",
+          4: "oklch(0.90 0.005 220)",
         },
         chart: {
           1: "oklch(var(--chart-1))",
@@ -90,8 +90,8 @@ export default {
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgba(0,0,0,0.05)",
-        card: "0 4px 24px rgba(0,0,0,0.4)",
-        teal: "0 0 0 2px oklch(0.73 0.14 174 / 0.3)",
+        card: "0 2px 12px rgba(0,0,0,0.08)",
+        teal: "0 0 0 2px oklch(0.55 0.13 174 / 0.3)",
       },
       keyframes: {
         "accordion-down": {

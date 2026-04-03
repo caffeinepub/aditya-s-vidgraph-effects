@@ -94,7 +94,7 @@ function SliderRow({
         onChange={(e) => onChange(Number(e.target.value))}
         className="teal-slider w-full"
         style={{
-          background: `linear-gradient(to right, oklch(0.73 0.14 174) ${pct}%, oklch(0.24 0.01 220) ${pct}%)`,
+          background: `linear-gradient(to right, oklch(0.55 0.13 174) ${pct}%, oklch(0.85 0.005 220) ${pct}%)`,
         }}
       />
     </div>
@@ -341,7 +341,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
-      <Toaster theme="dark" />
+      <Toaster theme="light" />
 
       {/* Header */}
       <header className="sticky top-0 z-50 bg-surface-2 border-b border-border">
@@ -416,7 +416,7 @@ export default function App() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     className="absolute inset-0 flex flex-col items-center justify-center cursor-pointer group"
-                    style={{ background: "oklch(0.11 0.005 220)" }}
+                    style={{ background: "oklch(0.92 0.004 220)" }}
                     onClick={() => fileInputRef.current?.click()}
                     onDrop={handleDrop}
                     onDragOver={(e) => {
@@ -485,7 +485,7 @@ export default function App() {
                     onChange={(e) => handleSeek(Number(e.target.value))}
                     className="teal-slider w-full"
                     style={{
-                      background: `linear-gradient(to right, oklch(0.73 0.14 174) ${(currentTime / (duration || 1)) * 100}%, oklch(0.24 0.01 220) ${(currentTime / (duration || 1)) * 100}%)`,
+                      background: `linear-gradient(to right, oklch(0.55 0.13 174) ${(currentTime / (duration || 1)) * 100}%, oklch(0.85 0.005 220) ${(currentTime / (duration || 1)) * 100}%)`,
                     }}
                   />
                   <div className="flex items-center gap-3">
@@ -523,7 +523,7 @@ export default function App() {
                         onChange={(e) => handleVolume(Number(e.target.value))}
                         className="teal-slider w-20"
                         style={{
-                          background: `linear-gradient(to right, oklch(0.73 0.14 174) ${isMuted ? 0 : volume}%, oklch(0.24 0.01 220) ${isMuted ? 0 : volume}%)`,
+                          background: `linear-gradient(to right, oklch(0.55 0.13 174) ${isMuted ? 0 : volume}%, oklch(0.85 0.005 220) ${isMuted ? 0 : volume}%)`,
                         }}
                       />
                     </div>
